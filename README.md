@@ -35,31 +35,27 @@ I am a highly motivated and skilled Junior Full-Stack Developer with 2 years of 
 </p>
 
 ---
-
 ## 💼 Professional Experience
 
-### 🧑‍💻 Software Engineer Intern
-*RadicalX (10/2023 to 02/2024, Remote)*
-- Achieved a 30% improvement in website load times by optimizing HTML, CSS, and JavaScript code.
-- Reduced user interface bugs by 25% through rigorous testing and debugging.
-- Enhanced user interaction, leading to a 40% increase in dynamic web application features.
-- Improved site accessibility, increasing mobile user engagement by 35%.
+### 🧪 Test Engineer
+*BMM Testlabs (12/2025 to Present)*
+- Perform functional testing to verify that software behaves as intended.
+- Carry out compliance testing against required standards.
+
+### ☕ Team Member
+*Tim Hortons (06/2024 to Present, Moncton NB)*
+- Collaborate with team members to ensure smooth workflow and meet daily targets.
+- Operate point-of-sale (POS) systems to process transactions accurately and efficiently.
 
 ### 📦 Warehouse Associate
 *Trade Technocrats (01/2024 to 04/2024, Scarborough ON)*
-- Enhanced warehouse efficiency by updating products and tracking inventory.
+- Enhanced warehouse efficiency by updating 5-7 products daily and tracking inventory in the system and online.
 - Expedited online order processing, ensuring thorough order verification.
 
-### 🛒 Floor Assistant
+### 🛒 Floor Associate
 *Panchvati Supermarket (09/2022 to 12/2023, Scarborough ON)*
-- Increased customer satisfaction through efficient service.
-- Boosted team productivity and maintained a cleaner store environment.
-
-### 💻 Freelancer Developer
-*CM Infotech (12/2022 to 09/2023, Remote)*
-- Increased client satisfaction by delivering high-quality work within deadlines.
-- Boosted revenue by 30% through successful marketing campaigns.
-
+- Increased customer satisfaction by 20% year over year through efficient, friendly service.
+- Boosted team productivity and contributed to a 30% cleaner store environment.
 ---
 
 ## 🎓 Education
